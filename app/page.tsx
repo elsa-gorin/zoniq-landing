@@ -27,7 +27,7 @@ export default function Home() {
               <h1 className="mb-10 text-5xl font-bold text-white lg:text-6xl" style={{ lineHeight: 'calc(1em - 1px)' }}>
                 Find out what you can build on your NYC property
               </h1>
-              <div className="mx-auto max-w-2xl">
+              <div className="mx-auto max-w-3xl">
                 <div className="flex items-center rounded-lg bg-white shadow-lg px-4">
                   <svg
                     className="h-5 w-5 flex-shrink-0 text-gray-400"
